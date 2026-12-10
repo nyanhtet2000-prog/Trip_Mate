@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Mate | Group Chat</title>
+    <link rel="stylesheet" href="css/trip-chat.css">
+</head>
+
+<body class="chat-page">
+
+    <header class="chat-header">
+        <a href="app.html" class="logo">TRIPMATE</a>
+        <a href="app.html" class="back-link">← Back to My Trips</a>
+    </header>
+
+    <main class="chat-container">
+
+        <section class="trip-info">
+            <div>
+                <p class="small-heading">TRIP GROUP CHAT</p>
+                <h1 id="tripTitle">Loading trip...</h1>
+                <p id="tripDestination" class="trip-destination"></p>
+            </div>
+            <span id="memberRole" class="role-label">Checking...</span>
+        </section>
+
+        <section class="chat-card">
+
+            <div id="chatMessages" class="chat-messages">
+                <p class="loading-message">Loading messages...</p>
+            </div>
+
+            <div id="chatError" class="chat-error"></div>
+
+            <form id="messageForm" class="message-form">
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="Type your message..."
+                    maxlength="2000"
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit" id="sendButton">Send</button>
+            </form>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="js/trip-chat.js"></script>
+
+</body>
+</html>

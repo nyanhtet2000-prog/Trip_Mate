@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trip Mate | Home</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="app-page">
+
+  <header class="main-header">
+
+    <a href="app.html" class="logo">
+      TRIP<span>MATE</span>
+    </a>
+
+    <nav>
+      <a href="#discover">Discover</a>
+      <a href="#map">Map</a>
+      <a href="create-trip.html">Create Trip</a>
+      <a href="#trips">My Trips</a>
+      <a href="host-requests.html">My Requests</a>
+    </nav>
+
+    <div class="user-menu">
+      <span id="currentUserName">Traveler</span>
+
+      <a href="profile.html" class="profile-link">
+        My Profile
+      </a>
+
+      <button
+        id="logoutButton"
+        class="logout-button"
+        type="button">
+        Logout
+      </button>
+    </div>
+
+  </header>
+
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="discover">
+
+      <div class="hero-content">
+
+        <p class="eyebrow">YOUR NEXT ADVENTURE</p>
+
+        <h1>
+          Travel somewhere<br>
+          <span>worth remembering.</span>
+        </h1>
+
+        <p>
+          Find places to visit and people who want
+          to experience them with you.
+        </p>
+
+      </div>
+
+
+      <!-- SEARCH -->
+      <div class="search-panel">
+
+        <div class="search-field">
+          <label for="destinationInput">WHERE</label>
+
+          <input
+            id="destinationInput"
+            type="text"
+            placeholder="Tokyo, Osaka, Seoul...">
+        </div>
+
+
+        <div class="search-field">
+          <label for="travelDate">DATE</label>
+
+          <input
+            id="travelDate"
+            type="date">
+        </div>
+
+
+        <button
+          id="searchButton"
+          class="primary-button"
+          type="button">
+
+          EXPLORE <span>→</span>
+
+        </button>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- DISCOVER TRIPS -->
+    <section class="section-container">
+
+      <div class="section-title">
+
+        <div>
+          <p class="eyebrow">DISCOVER</p>
+          <h2>Find your travel experience</h2>
+        </div>
+
+
+        <div class="filter-buttons">
+
+          <button
+            class="filter active"
+            data-gender="all"
+            type="button">
+            Everyone
+          </button>
+
+          <button
+            class="filter"
+            data-gender="female"
+            type="button">
+            Girls
+          </button>
+
+          <button
+            class="filter"
+            data-gender="male"
+            type="button">
+            Boys
+          </button>
+
+        </div>
+
+      </div>
+
+
+      <div id="travelMessage"></div>
+
+      <div id="travelCards" class="travel-grid">
+
+        <p>Loading travel posts...</p>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- MAP SECTION -->
+    <section class="map-section" id="map">
+
+      <div class="map-heading">
+
+        <p class="eyebrow">EXPLORE THE AREA</p>
+
+        <h2>Discover nearby places</h2>
+
+        <p>
+          Find popular attractions, restaurants and shops
+          around your destination.
+        </p>
+
+      </div>
+
+      <div id="mapContainer"></div>
+
+    </section>
+
+
+
+    <!-- MY TRIPS -->
+    <section
+      class="section-container"
+      id="trips">
+
+      <div class="section-title">
+
+        <div>
+          <p class="eyebrow">TRAVEL TOGETHER</p>
+          <h2>My Travel Posts</h2>
+        </div>
+
+        <a href="create-trip.html" class="primary-button">
+          + Create Trip
+        </a>
+
+      </div>
+
+
+      <div id="myTravelCards" class="travel-grid">
+
+        <p>Loading your trips...</p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <script type="module" src="js/app.js"></script>
+
+</body>
+</html>

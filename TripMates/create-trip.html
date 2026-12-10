@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Trip Mate | Create a Trip</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/create-trip.css">
+</head>
+
+<body class="create-trip-page">
+
+  <header class="main-header">
+
+    <a href="app.html" class="logo">
+      TRIP<span>MATE</span>
+    </a>
+
+    <nav>
+      <a href="app.html#discover">Discover</a>
+      <a href="app.html#map">Map</a>
+      <a href="app.html#trips">My Trips</a>
+    </nav>
+
+    <div class="user-menu">
+      <a href="profile.html" class="profile-link">My Profile</a>
+      <button id="logoutButton" class="logout-button" type="button">
+        Logout
+      </button>
+    </div>
+
+  </header>
+
+
+  <main class="create-trip-container">
+
+    <a href="app.html" class="back-link">
+      ← Back to Home
+    </a>
+
+    <div class="create-trip-heading">
+
+      <p class="eyebrow">TRAVEL TOGETHER</p>
+
+      <h1>Create Your Trip</h1>
+
+      <p>
+        Share your travel plan and find people
+        who want to explore together.
+      </p>
+
+    </div>
+
+
+    <form id="createTripForm" class="create-trip-form">
+
+      <div class="form-section-title">
+        <h2>Trip Information</h2>
+        <p>Tell us about your next adventure.</p>
+      </div>
+
+
+      <!-- TRIP TITLE -->
+      <div class="trip-input-group">
+
+        <label for="tripTitle">
+          Trip Title <span>*</span>
+        </label>
+
+        <input
+          type="text"
+          id="tripTitle"
+          name="title"
+          placeholder="Example: Weekend in Kyoto"
+          maxlength="100"
+          required
+        >
+
+      </div>
+
+
+      <!-- DESTINATION -->
+      <div class="trip-input-group">
+
+        <label for="destination">
+          Destination <span>*</span>
+        </label>
+
+        <input
+          type="text"
+          id="destination"
+          name="destination"
+          placeholder="Example: Kyoto, Japan"
+          maxlength="150"
+          required
+        >
+
+      </div>
+
+
+      <!-- DATE -->
+      <div class="trip-date-grid">
+
+        <div class="trip-input-group">
+
+          <label for="startDate">
+            Start Date <span>*</span>
+          </label>
+
+          <input
+            type="date"
+            id="startDate"
+            name="start_date"
+            required
+          >
+
+        </div>
+
+
+        <div class="trip-input-group">
+
+          <label for="endDate">
+            End Date
+          </label>
+
+          <input
+            type="date"
+            id="endDate"
+            name="end_date"
+          >
+
+        </div>
+
+      </div>
+
+
+      <!-- BUDGET -->
+      <div class="trip-input-group">
+
+        <label for="budget">
+          Estimated Budget (¥) <span>*</span>
+        </label>
+
+        <input
+          type="number"
+          id="budget"
+          name="budget"
+          placeholder="Example: 30000"
+          min="0"
+          step="1"
+          required
+        >
+
+        <small>
+          Enter your estimated budget per person.
+        </small>
+
+      </div>
+
+
+      <!-- PARTICIPANTS -->
+      <div class="trip-input-group">
+
+        <label for="maxParticipants">
+          Maximum Participants <span>*</span>
+        </label>
+
+        <select
+          id="maxParticipants"
+          name="max_participants"
+          required
+        >
+          <option value="2">2 people</option>
+          <option value="3">3 people</option>
+          <option value="4" selected>4 people</option>
+          <option value="5">5 people</option>
+          <option value="6">6 people</option>
+          <option value="7">7 people</option>
+          <option value="8">8 people</option>
+          <option value="10">10 people</option>
+          <option value="15">15 people</option>
+          <option value="20">20 people</option>
+        </select>
+
+      </div>
+
+
+      <!-- DESCRIPTION -->
+      <div class="trip-input-group">
+
+        <label for="description">
+          Trip Description
+        </label>
+
+        <textarea
+          id="description"
+          name="description"
+          rows="6"
+          maxlength="2000"
+          placeholder="Tell other travelers about your trip, activities, meeting place, and plans..."
+        ></textarea>
+
+      </div>
+
+
+      <!-- MESSAGE -->
+      <div
+        id="tripMessage"
+        class="trip-message"
+        role="status"
+        aria-live="polite"
+      ></div>
+
+
+      <!-- SUBMIT -->
+      <button
+        type="submit"
+        id="createTripButton"
+        class="create-trip-button"
+      >
+        CREATE TRIP <span>→</span>
+      </button>
+
+
+      <p class="required-note">
+        * Required fields
+      </p>
+
+    </form>
+
+  </main>
+
+
+  <script type="module" src="js/create-trip.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,122 @@
+.trip-details-container {
+    width: min(900px, 92%);
+    margin: 50px auto;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 22px;
+    color: var(--orange-dark);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.trip-details-card,
+.join-section {
+    background: #ffffff;
+    border: 1px solid #e8e5d9;
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+}
+
+.trip-details-card h1 {
+    font-size: 30px;
+    margin: 12px 0;
+    color: var(--dark);
+}
+
+.trip-details-card h2,
+.join-section h2 {
+    margin-bottom: 15px;
+    color: var(--dark);
+}
+
+.trip-details-card p {
+    line-height: 1.7;
+    margin: 10px 0;
+}
+
+.trip-details-card .trip-description {
+    margin-top: 20px;
+    padding: 18px;
+    background: #f6f4e9;
+    border-radius: 10px;
+    white-space: pre-wrap;
+}
+
+.trip-detail-label {
+    font-weight: 700;
+    color: var(--orange-dark);
+}
+
+.join-section p {
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.join-section textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd9cc;
+    border-radius: 8px;
+    font-family: inherit;
+    resize: vertical;
+}
+
+.join-section textarea:focus {
+    outline: 2px solid var(--orange-dark);
+    border-color: transparent;
+}
+
+.join-section .primary-button {
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.join-section .primary-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.form-message.success {
+    color: #16834a;
+    margin-top: 15px;
+}
+
+.form-message.error {
+    color: #c0392b;
+    margin-top: 15px;
+}
+
+.trip-status-label {
+    display: inline-block;
+    background: #e5f5e9;
+    color: #247a42;
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+@media (max-width: 600px) {
+
+    .trip-details-container {
+        margin: 25px auto;
+    }
+
+    .trip-details-card,
+    .join-section {
+        padding: 20px;
+    }
+
+    .trip-details-card h1 {
+        font-size: 24px;
+    }
+
+}

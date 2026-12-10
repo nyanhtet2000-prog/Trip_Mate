@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Trip Mate | My Profile</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page profile-page">
+
+  <div class="travel-background">
+    <div class="sun"></div>
+    <div class="cloud cloud-one"></div>
+    <div class="cloud cloud-two"></div>
+    <div class="wave wave-one"></div>
+    <div class="wave wave-two"></div>
+  </div>
+
+  <main class="form-page-wrapper profile-wrapper">
+
+    <section class="form-header">
+
+      <a href="app.html" class="back-link">
+        ← Back to Trip Mate
+      </a>
+
+      <p class="eyebrow">YOUR TRAVEL IDENTITY</p>
+
+      <h1>My Profile</h1>
+
+      <p>
+        View and update your personal information
+        and travel interests.
+      </p>
+
+    </section>
+
+    <section class="form-card">
+
+      <form id="profileForm">
+
+        <div class="input-group full">
+          <label>Email Address</label>
+          <input
+            type="email"
+            id="profileEmail"
+            readonly
+          >
+        </div>
+
+        <div class="form-grid">
+
+          <div class="input-group full">
+            <label>Full Name</label>
+            <input
+              type="text"
+              id="profileName"
+              required
+              maxlength="100"
+            >
+          </div>
+
+          <div class="input-group">
+            <label>Birthday</label>
+            <input
+              type="date"
+              id="profileBirthday"
+            >
+          </div>
+
+          <div class="input-group">
+            <label>Gender</label>
+
+            <select id="profileGender">
+              <option value="">Prefer not to say</option>
+              <option value="female">Female</option>
+              <option value="male">Male</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="input-group full">
+            <label>Phone Number</label>
+            <input
+              type="tel"
+              id="profilePhone"
+              maxlength="30"
+            >
+          </div>
+
+          <div class="input-group full">
+            <label>Hobbies</label>
+            <input
+              type="text"
+              id="profileHobbies"
+              placeholder="Football, baseball, photography..."
+            >
+          </div>
+
+          <div class="input-group full">
+            <label>Travel Interests</label>
+            <input
+              type="text"
+              id="profileInterests"
+              placeholder="Food, sightseeing, concerts, nature..."
+            >
+          </div>
+
+          <div class="input-group full">
+            <label>Favorite Teams / Artists</label>
+            <input
+              type="text"
+              id="profileTeams"
+              placeholder="Favorite football team, baseball team..."
+            >
+          </div>
+
+        </div>
+
+        <button
+          type="submit"
+          id="saveProfileButton"
+          class="primary-button"
+        >
+          SAVE PROFILE <span>→</span>
+        </button>
+
+        <p
+          id="profileMessage"
+          class="form-message"
+          role="status"
+        ></p>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <script type="module" src="js/profile.js"></script>
+
+</body>
+</html>

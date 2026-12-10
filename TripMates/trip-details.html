@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Trip Mate | Trip Details</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/trip-details.css">
+</head>
+
+<body class="app-page">
+
+    <header class="main-header">
+
+        <a href="app.html" class="logo">
+            TRIP<span>MATE</span>
+        </a>
+
+        <nav>
+            <a href="app.html#discover">Discover</a>
+            <a href="create-trip.html">Create Trip</a>
+            <a href="app.html#trips">My Trips</a>
+        </nav>
+
+        <div class="user-menu">
+            <span id="currentUserName">Traveler</span>
+
+            <a href="profile.html" class="profile-link">
+                My Profile
+            </a>
+
+            <button
+                id="logoutButton"
+                class="logout-button"
+                type="button">
+                Logout
+            </button>
+        </div>
+
+    </header>
+
+
+    <main class="trip-details-container">
+
+        <a href="app.html" class="back-link">
+            ← Back to Discover
+        </a>
+
+        <div id="tripContent" class="trip-details-card">
+
+            <p>Loading trip details...</p>
+
+        </div>
+
+
+        <section id="joinSection" class="join-section">
+
+            <h2>Join This Trip</h2>
+
+            <p>
+                Send a request to the trip host if you want
+                to participate in this trip.
+            </p>
+
+            <form id="joinTripForm">
+
+                <div class="input-group">
+
+                    <label for="joinMessage">
+                        Message to Host
+                    </label>
+
+                    <textarea
+                        id="joinMessage"
+                        rows="5"
+                        maxlength="1000"
+                        placeholder="Hello! I would like to join your trip..."
+                    ></textarea>
+
+                </div>
+
+                <button
+                    type="submit"
+                    id="joinTripButton"
+                    class="primary-button">
+
+                    SEND JOIN REQUEST →
+
+                </button>
+
+            </form>
+
+            <p id="joinMessageStatus" class="form-message"></p>
+
+        </section>
+
+    </main>
+
+
+    <script type="module" src="js/trip-details.js"></script>
+
+</body>
+</html>

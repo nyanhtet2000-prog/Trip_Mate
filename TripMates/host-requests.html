@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Mate | Join Requests</title>
+    <link rel="stylesheet" href="css/host-requests.css">
+</head>
+<body>
+
+<header class="requests-header">
+    <a href="app.html" class="logo">TRIP<span>MATE</span></a>
+
+    <nav>
+        <a href="app.html">Discover</a>
+        <a href="create-trip.html">Create Trip</a>
+        <a href="host-requests.html" class="active">My Requests</a>
+    </nav>
+
+    <div class="header-user">
+        <span id="currentUserName">Loading...</span>
+        <button id="logoutButton">Logout</button>
+    </div>
+</header>
+
+<main class="requests-container">
+    <div class="page-heading">
+        <p class="eyebrow">TRIP MANAGEMENT</p>
+        <h1>Join Requests</h1>
+        <p>Manage people who want to join your trips.</p>
+    </div>
+
+    <div id="requestsMessage" class="message"></div>
+
+    <div id="requestsContainer">
+        <p class="loading">Loading requests...</p>
+    </div>
+</main>
+
+<script type="module" src="js/host-requests.js"></script>
+</body>
+</html>

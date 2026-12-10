@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "DM Sans", Arial, sans-serif;
+    background: #f6f4e9;
+    color: #25231f;
+}
+
+.requests-header {
+    min-height: 75px;
+    padding: 15px 6%;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    color: #25231f;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #b75b50;
+}
+
+.requests-header nav {
+    display: flex;
+    gap: 25px;
+}
+
+.requests-header nav a {
+    color: #555;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.requests-header nav a.active,
+.requests-header nav a:hover {
+    color: #b75b50;
+}
+
+.header-user {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-user button {
+    border: none;
+    background: #b75b50;
+    color: white;
+    padding: 10px 17px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.requests-container {
+    width: min(1000px, 90%);
+    margin: 55px auto;
+}
+
+.page-heading {
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    color: #b75b50;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.page-heading h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.page-heading > p:last-child {
+    color: #777;
+}
+
+.request-card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.trip-title {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.trip-destination {
+    color: #b75b50;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.requester-info {
+    border-top: 1px solid #eee;
+    padding-top: 18px;
+}
+
+.requester-info p {
+    margin-bottom: 9px;
+    line-height: 1.6;
+}
+
+.request-message {
+    background: #f8f7f2;
+    padding: 14px;
+    border-radius: 8px;
+    margin: 12px 0;
+    color: #555;
+    white-space: pre-wrap;
+}
+
+.request-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.status-pending {
+    background: #fff2d5;
+    color: #9b6b13;
+}
+
+.status-approved {
+    background: #e0f4e5;
+    color: #26733b;
+}
+
+.status-rejected {
+    background: #fbe4e1;
+    color: #a13e34;
+}
+
+.request-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.request-actions button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.approve-button {
+    background: #2f8b50;
+    color: white;
+}
+
+.reject-button {
+    background: #b75b50;
+    color: white;
+}
+
+.request-actions button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.message {
+    margin-bottom: 18px;
+    color: #b75b50;
+    font-weight: 600;
+}
+
+.loading,
+.empty-message {
+    padding: 25px;
+    text-align: center;
+    color: #777;
+    background: white;
+    border-radius: 12px;
+}
+
+@media (max-width: 700px) {
+    .requests-header {
+        flex-wrap: wrap;
+    }
+
+    .requests-header nav {
+        order: 3;
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .header-user {
+        font-size: 13px;
+    }
+
+    .page-heading h1 {
+        font-size: 29px;
+    }
+
+    .request-card {
+        padding: 18px;
+    }
+}
